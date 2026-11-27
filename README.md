@@ -17,6 +17,16 @@ I am continuously developing my expertise across Azure, Microsoft Entra ID, Micr
 | :--- |:---:|
 | 1- [Microsoft Purview Communication Compliance – Insider Risk Detection](https://github.com/stevencampbell368/microsoft-purview-communication-compliance)|`Microsoft Purview`, `Communication Compliance`, `Trainable Classifiers`, `Exchange Online`, `Microsoft Teams`,`Microsoft 365`, `Insider Risk`, `RBAC/ Least Privilege`,`Data Governance`,`Compliance Engineering`,`Alert Triage`|
 | 2- [Microsoft Entra ID – Privileged Account Audit](https://github.com/stevencampbell368/entra-id-privileged-account-audit)|`Microsoft Entra ID`, `PowerShell`, `Microsoft Graph`, `IAM`, `RBAC`,`Privileged Access Management`, `Identity Governance`, `Directory Role Auditing`,`Access Control`,`CSV Reporting`,`Automation`|
+| 3- [Microsoft Entra ID – Zero Trust & Conditional Access](https://github.com/stevencampbell368/entra-id-privileged-account-audit)|`Microsoft Entra ID`, `PowerShell`, `Microsoft Graph`, `IAM`, `RBAC`,`Privileged Access Management`, `Identity Governance`, `Directory Role Auditing`,`Access Control`,`CSV Reporting`,`Automation`|
+| 4- [Microsoft Entra ID – Privileged Account Audit](https://github.com/stevencampbell368/entra-id-privileged-account-audit)|`Microsoft Entra ID`, `PowerShell`, `Microsoft Graph`, `IAM`, `RBAC`,`Privileged Access Management`, `Identity Governance`, `Directory Role Auditing`,`Access Control`,`CSV Reporting`,`Automation`|
+| 5- [Microsoft Entra ID – Privileged Account Audit](https://github.com/stevencampbell368/entra-id-privileged-account-audit)|`Microsoft Entra ID`, `PowerShell`, `Microsoft Graph`, `IAM`, `RBAC`,`Privileged Access Management`, `Identity Governance`, `Directory Role Auditing`,`Access Control`,`CSV Reporting`,`Automation`|
+
+
+
+
+
+
+
 
 
 <br />
