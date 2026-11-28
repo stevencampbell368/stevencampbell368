@@ -1,18 +1,31 @@
 <img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=stevencampbell368.stevencampbell368" />
 
 <h1 align="center">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋🏾;+I'm+Steven!;" />
+    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=600&height=70&duration=4000&lines=Welcome+to+My+Portfolio+!;" />
 </h1>
 
-I am a Cyber Security professional with 6+ years of experience across security operations, cloud security, identity, endpoint and infrastructure security.
+Cyber Security professional with 6+ years of experience across Identity and Access Management (IAM), Security Operations, cloud security and IT infrastructure. Currently working as a Deputy SOC Lead, with hands-on experience investigating identity-based threats, reviewing privileged access and supporting security operations across enterprise environments.
 
-This portfolio showcases hands on security projects and practical implementations covering security monitoring, incident response, vulnerability management, IAM, security hardening, threat detection, infrastructure security, automation and cloud security across Microsoft Azure and enterprise environments.
+My technical focus is Microsoft Entra ID, Okta, Identity Governance and Administration (IGA), privileged access management and identity security. I develop practical projects using PowerShell and Microsoft Graph to explore identity lifecycle automation, access governance, privileged account auditing and security controls.
 
-I am continuously developing my expertise across Azure, Microsoft Entra ID, Microsoft Sentinel, Microsoft Defender, Terraform, SIEM/SOAR, Zero Trust, identity security and security engineering, with a focus on building secure, resilient and well managed environments.
+I also have experience across Microsoft Purview, Data Loss Prevention (DLP), insider risk, Microsoft Sentinel, Defender XDR and security investigations, providing an understanding of how identity security connects with wider Governance, Risk and Compliance (GRC) objectives.
 
-<br />
+Currently developing my expertise in access reviews, entitlement management, identity provisioning and deprovisioning, access certifications and identity governance automation.
 
-###  👨‍💻 Projects:
+
+## Technical Skills
+
+| Category | Skills & Technologies |
+|---|---|
+| **Identity & Access Management (IAM)** | Microsoft Entra ID, Okta, RBAC, MFA, SSO, Conditional Access, Identity Protection |
+| **Identity Governance (IGA)** | Joiner-Mover-Leaver (JML), User Provisioning, Deprovisioning, Access Reviews, Privileged Access Auditing |
+| **Identity Security & PAM** | Privileged Identity Management (PIM), Least Privilege, Role-Based Access Control, Access Monitoring |
+| **GRC & Data Protection** | Microsoft Purview, Data Loss Prevention (DLP), Insider Risk Management, Compliance Policies, Audit Evidence, ISO 27001 |
+| **Automation & Scripting** | PowerShell, Microsoft Graph API, Okta Workflows, Python, Bash |
+| **Security Operations** | Microsoft Sentinel, Microsoft Defender XDR, KQL, Threat Hunting, Incident Response, Vulnerability Management |
+
+
+### Featured Projects:
 | Projects | Skills/Knowledge Gained | 
 | :--- |:---:|
 | 1- [Microsoft Purview Communication Compliance – Insider Risk Detection](https://github.com/stevencampbell368/microsoft-purview-communication-compliance)|`Microsoft Purview`, `Communication Compliance`, `Trainable Classifiers`, `Exchange Online`, `Microsoft Teams`,`Microsoft 365`, `Insider Risk`, `RBAC/ Least Privilege`,`Data Governance`,`Compliance Engineering`,`Alert Triage`|
@@ -22,22 +35,23 @@ I am continuously developing my expertise across Azure, Microsoft Entra ID, Micr
 | 5- [Okta – Dormant Account Lifecycle Management](https://github.com/stevencampbell368/entra-id-privileged-account-audit)|`Okta Identity Engine`, `Okta Workflows`, `Okta Automations`, `System Log`, `Google Sheets`,`Dormant Account Detection`, `Identity Policies`, `Automated Deactivation`,`Privileged Account Exclusions`,`Lifecycle Audit Logging`,`Access Hygiene`,`Identity Governance`|
 
 
-
 <br />
 
-###   📜 Certifications:
+### Certifications:
                                                                                               
-- CompTIA Security+ (SY0-701) 
-- ICS310: ICS Cybersecurity Foundations
+- Jamf Certified Tech
+- Okta Essentials
+- CompTIA Security+ (SY0-701)
+- Blue Team Level 1 (BTL1)
 - Microsoft Certified: Security Operations Analyst (SC-200)
 - Microsoft Certified: Identity and Access Administrator Associate (SC-300) - *In Progress*
 
 <br />
 
 
-**Stay tuned for updates!**
+**Connect With Me**
 
-This portfolio will continue to grow as I complete new projects and expand my cloud security knowledge. Feel free to check back to follow my progress and explore more of my skills and experience. Thank you for visiting.
+I'm interested in opportunities and discussions across IAM, Identity Governance, Identity Security and GRC.
 
 <br />
 
