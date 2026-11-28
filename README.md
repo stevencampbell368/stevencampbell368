@@ -34,9 +34,6 @@ Currently developing my expertise in access reviews, entitlement management, ide
 | 4- [Okta – Identity Lifecycle Automation (Joiner, Mover, Leaver)](https://github.com/stevencampbell368/entra-id-privileged-account-audit)|`Okta`, `Okta Workflows`, `Identity Lifecycle Management`, `Joiner Mover Leaver (JML)`, `RBAC`,`User Provisioning`, `Automated Group Assignment`, `User Attribute Mapping`,`Access Deprovisioning`,`Workflow Automation`,`Audit Evidence`,`Access Governance`|
 | 5- [Okta – Dormant Account Lifecycle Management](https://github.com/stevencampbell368/entra-id-privileged-account-audit)|`Okta Identity Engine`, `Okta Workflows`, `Okta Automations`, `System Log`, `Google Sheets`,`Dormant Account Detection`, `Identity Policies`, `Automated Deactivation`,`Privileged Account Exclusions`,`Lifecycle Audit Logging`,`Access Hygiene`,`Identity Governance`|
 
-
-<br />
-
 ### Certifications:
                                                                                               
 - Jamf Certified Tech
