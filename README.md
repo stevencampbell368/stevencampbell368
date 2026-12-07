@@ -32,6 +32,7 @@ Currently developing my expertise in access reviews, entitlement management, ide
 | [Microsoft Entra ID – Privileged Account Audit](https://github.com/stevencampbell368/entra-id-privileged-account-audit)|`Microsoft Entra ID`, `PowerShell`, `Microsoft Graph`, `IAM`, `RBAC`,`Privileged Access Management`, `Identity Governance`, `Directory Role Auditing`,`Access Control`,`CSV Reporting`,`Automation`|
 | [Microsoft Entra ID – Zero Trust & Conditional Access](https://github.com/stevencampbell368/entra-conditional-access-zero-trust)|`Microsoft Entra ID`, `Conditional Access`, `MFA`, `Zero Trust`, `RBAC`,`Identity Protection`, `Sign-in Risk`, `Device Compliance`,`Legacy Authentication Blocking`,`Conditional Access What If`,`Access Control Testing`|
 | [Okta – Dormant Account Lifecycle Management](https://github.com/stevencampbell368/Okta-Dormant-Account-Lifecycle)|`Okta Identity Engine`, `Okta Workflows`, `Okta Automations`, `System Log`, `Google Sheets`,`Dormant Account Detection`, `Identity Policies`, `Automated Deactivation`,`Privileged Account Exclusions`,`Lifecycle Audit Logging`,`Access Hygiene`,`Identity Governance`|
+| Enterprise Active Directory & IAM Security Lab <br/> **(In Progress)** | `Active Directory Domain Services`, `Windows Server`, `PowerShell`, `RBAC`, `Group Policy`, `Windows LAPS`, `JML Automation`, `Privileged Group Auditing`, `Security Monitoring`, `Hybrid Identity` *(planned scope)* |
 
 ### Certifications:
                                                                                               
