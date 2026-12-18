@@ -33,7 +33,7 @@ Currently developing my expertise in access reviews, entitlement management, ide
 | [Microsoft Entra ID – Zero Trust & Conditional Access](https://github.com/stevencampbell368/entra-conditional-access-zero-trust) | `Microsoft Entra ID`, `Conditional Access`, `MFA`, `Zero Trust`, `RBAC`, `Identity Protection`, `Sign-in Risk`, `Device Compliance`, `Legacy Authentication Blocking`, `Conditional Access What If`, `Access Control Testing` |
 | [Microsoft Entra ID – Non-Human Identity Inventory & Remediation](https://github.com/stevencampbell368/Non-Human-Identity-Inventory-Remediation)| `Microsoft Entra ID`, `PowerShell`, `Microsoft Graph`,`Non-Human Identity Security`, `App Registrations`, `Service Principals`, `Secrets & Certificates`, `Credential Expiry Monitoring`, `Identity Governance`, `Risk Assessment`, `CSV Reporting`, `Automation`|
 | [Okta – Dormant Account Lifecycle Management](https://github.com/stevencampbell368/Okta-Dormant-Account-Lifecycle) **(In Progress)** | `Okta Identity Engine`, `Okta Workflows`, `Okta Automations`, `System Log`, `Google Sheets`, `Dormant Account Detection`, `Identity Policies`, `Automated Deactivation`, `Privileged Account Exclusions`, `Lifecycle Audit Logging`, `Access Hygiene`, `Identity Governance`|
-| [Enterprise Active Directory & IAM Security Lab](https://github.com/stevencampbell368/enterprise-active-directory-iam-lab) **(In Progress)** | `Active Directory`, `Windows Server`, `DNS`, `OU Design`, `RBAC / AGDLP`, `Group Policy`, `Windows LAPS`, `Privileged Access`, `PowerShell Automation`, `JML`, `Group Auditing`, `Security Monitoring`, `Microsoft Sentinel`, `Hybrid Identity`|
+| Hybrid Identity Lifecycle & Access Governance Project **(Planned)** | `Microsoft Entra ID`, `Active Directory`, `Horilla`, `midPoint`, `Hybrid Identity`, `Identity Governance & Administration (IGA)`, `Joiner-Mover-Leaver (JML)`, `Identity Provisioning & Deprovisioning`, `Access Requests`, `Role-Based Access Control (RBAC)`, `Access Governance`, `Lifecycle Automation`, `PowerShell`, `Identity Synchronisation`|
 
 ### Certifications:
                                                                                               
@@ -62,7 +62,7 @@ I'm interested in opportunities and discussions across IAM, Identity Governance,
   </a>
   <a href="http://www.linkedin.com/in/steven-campbell-862258147" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank" />
- </a>
+  </a>
   <a href="https://www.credly.com/users/steven-campbell.91d327e5" target="_blank">
      <img src="https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=todoist&logoColor=white" target="_blank" /> 
   </a>
