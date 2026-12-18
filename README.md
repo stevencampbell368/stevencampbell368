@@ -42,7 +42,8 @@ Currently developing my expertise in access reviews, entitlement management, ide
 - CompTIA Security+ (SY0-701)
 - Blue Team Level 1 (BTL1)
 - Microsoft Certified: Security Operations Analyst (SC-200)
-- Microsoft Certified: Identity and Access Administrator Associate (SC-300) - *In Progress*
+- Microsoft Certified: Identity and Access Administrator Associate (SC-300) - *Currently studying*
+- Microsoft Certified: Cloud and AI Security Engineer Associate (SC-500) - *Next certification*
 
 <br />
 
